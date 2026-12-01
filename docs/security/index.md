@@ -136,7 +136,7 @@ w5tC1dgrtiLBxa/2Rok0meY6gd6oX8AcuWFGbo/FIx5McGQd/ntIGHbaOr+wjLqJ
 
 ## Recent vulnerabilities
 
-- [Big CVE fix drop - December 1](https://illumos.topicbox.com/groups/developer/T92d84559d4b3762f)
+[December 1 CVE Drop](https://illumos.topicbox.com/groups/developer/T92d84559d4b3762f)
 
   - [Bug 18019 (SMB client)](https://illumos.org/issues/18019)
     [CVE-2026-16344](https://www.cve.org/CVERecord?id=CVE-2026-16344)
