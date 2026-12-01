@@ -136,6 +136,55 @@ w5tC1dgrtiLBxa/2Rok0meY6gd6oX8AcuWFGbo/FIx5McGQd/ntIGHbaOr+wjLqJ
 
 ## Recent vulnerabilities
 
+- [Big CVE fix drop - December 1](https://illumos.topicbox.com/groups/developer/T92d84559d4b3762f)
+
+  - [Bug 18019 (SMB client)](https://illumos.org/issues/18019)
+    [CVE-2026-16344](https://www.cve.org/CVERecord?id=CVE-2026-16344)
+
+  - [Bug 18604 (ICMP with IP-in-IPv4)](https://illumos.org/issues/18604)
+    [CVE-2026-115530](https://www.cve.org/CVERecord?id=CVE-2026-115530)
+
+  - [Bug 18605 (ICMPv6 and odd inner header)](https://illumos.org/issues/18605)
+    [CVE-2026-115531](https://www.cve.org/CVERecord?id=CVE-2026-115531)
+
+  - [Bug 18606 (SCTP INIT tag)](https://illumos.org/issues/18606)
+    [CVE-2026-115532](https://www.cve.org/CVERecord?id=CVE-2026-115532)
+
+  - [Bug 18608 (viona hardening 1)](https://illumos.org/issues/18608)
+    [CVE-2026-113871](https://www.cve.org/CVERecord?id=CVE-2026-113871)
+
+  - [Bug 18612 (NFSv3 file handles)](https://illumos.org/issues/18612)
+    [CVE-2026-113880](https://www.cve.org/CVERecord?id=CVE-2026-113880)
+
+  - [Bug 18648 (STREAMS hardening 1)](https://illumos.org/issues/18648)
+    [Bug 18759 (STREAMS hardening 2)](https://illumos.org/issues/18759)
+    [CVE-2026-114586](https://www.cve.org/CVERecord?id=CVE-2026-114586)
+
+  - [Bug 18740 (TCP and IPv4 self-encap)](https://illumos.org/issues/18740)
+    [CVE-2026-134177](https://www.cve.org/CVERecord?id=CVE-2026-134177)
+
+  - [Bug 18634 (ipf VLAN)](https://illumos.org/issues/18634)
+    [CVE-2026-136233](https://www.cve.org/CVERecord?id=CVE-2026-136233)
+
+  - [Bug 18636 (paddr_guest2host())](https://illumos.org/issues/18636)
+    [CVE-2026-136234](https://www.cve.org/CVERecord?id=CVE-2026-136234)
+
+  - [Bug 18640 (viona hardening 2)](https://illumos.org/issues/18640)
+    [CVE-2026-136236](https://www.cve.org/CVERecord?id=CVE-2026-136236)
+
+  - [Bug 18645 (viona zone checks)](https://illumos.org/issues/18645)
+    [CVE-2026-136238](https://www.cve.org/CVERecord?id=CVE-2026-136238)
+
+  - [Bug 18622 (viona page straddling)](https://illumos.org/issues/18622)
+    [CVE-2026-136232](https://www.cve.org/CVERecord?id=CVE-2026-136232)
+
+  - [Bug 18641 (viona MSI-X)](https://illumos.org/issues/18641)
+    [CVE-2026-136237](https://www.cve.org/CVERecord?id=CVE-2026-136237)
+
+  - [Bug 18644 (virtio ring sizes)](https://illumos.org/issues/18644)
+    [CVE-2026-136235](https://www.cve.org/CVERecord?id=CVE-2026-136235)
+
+
 - [Denial of service and missing authorization in door servers](
 https://illumos.topicbox.com/groups/developer/T3b859664594b7762)
 
