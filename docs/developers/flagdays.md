@@ -6,6 +6,10 @@ out specific actions that developers may need to perform to continue working
 with the sources. Such messages should also be archived here, for future
 reference.
 
+## 2026
+
+* [2026-12-08 Heads Up: nightly now checks .gitignore completeness](https://illumos.topicbox.com/groups/developer/T839631387904b78d/heads-up-nightly-now-checks-gitignore-completeness)
+
 ## 2024
 
 * [2024-09-03 Heads Up: Default VERSION now set in nightly, not env/illumos](https://illumos.topicbox.com/groups/developer/Tc3ad7b29c06f4cbb/heads-up-default-version-now-set-in-nightly-not-env-illumos)
